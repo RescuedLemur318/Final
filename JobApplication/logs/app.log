@@ -1,0 +1,340 @@
+2025-08-05T15:40:55.625+05:30  INFO 15660 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Starting JobApplication using Java 21.0.6 with PID 15660 (D:\Nik\cursor pj\JobApplication\target\classes started by Nikhil in D:\Nik\cursor pj\JobApplication)
+2025-08-05T15:40:55.642+05:30  INFO 15660 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-08-05T15:40:56.193+05:30  INFO 15660 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-05T15:40:56.246+05:30  INFO 15660 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 40 ms. Found 1 JPA repository interface.
+2025-08-05T15:40:56.771+05:30  INFO 15660 --- [JobApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-05T15:40:56.792+05:30  INFO 15660 --- [JobApplication] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-05T15:40:56.794+05:30  INFO 15660 --- [JobApplication] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-08-05T15:40:56.844+05:30  INFO 15660 --- [JobApplication] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-05T15:40:56.844+05:30  INFO 15660 --- [JobApplication] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1161 ms
+2025-08-05T15:40:57.007+05:30  INFO 15660 --- [JobApplication] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-05T15:40:57.060+05:30  INFO 15660 --- [JobApplication] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-08-05T15:40:57.079+05:30  INFO 15660 --- [JobApplication] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-05T15:40:57.285+05:30  INFO 15660 --- [JobApplication] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-05T15:40:57.310+05:30  INFO 15660 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-05T15:40:57.423+05:30  INFO 15660 --- [JobApplication] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@58fbcb71
+2025-08-05T15:40:57.423+05:30  INFO 15660 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-05T15:40:57.491+05:30  INFO 15660 --- [JobApplication] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-05T15:40:58.025+05:30  INFO 15660 --- [JobApplication] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-05T15:40:58.059+05:30  INFO 15660 --- [JobApplication] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-05T15:40:58.059+05:30  INFO 15660 --- [JobApplication] [main] c.e.J.config.SecurityConfig              : Creating in-memory users: Nikhil and admin
+2025-08-05T15:40:58.379+05:30  WARN 15660 --- [JobApplication] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-05T15:40:58.409+05:30  INFO 15660 --- [JobApplication] [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-08-05T15:40:58.602+05:30  INFO 15660 --- [JobApplication] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name customAuthenticationProvider
+2025-08-05T15:40:58.602+05:30  WARN 15660 --- [JobApplication] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-08-05T15:40:58.872+05:30  INFO 15660 --- [JobApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-05T15:40:58.888+05:30  INFO 15660 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Started JobApplication in 3.6 seconds (process running for 3.809)
+2025-08-05T15:40:58.897+05:30  INFO 15660 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Job Application Spring Boot app has started successfully.
+2025-08-05T15:43:52.605+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-05T15:43:52.606+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-05T15:43:52.608+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-05T15:43:53.051+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session created: CE7ABF1FA156879D7485AB61EB8502AC at 2025-08-05T15:43:53.051788800
+2025-08-05T15:43:53.052+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T15:43:58.337+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T15:43:58.376+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:43:58.376+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:43:58.508+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:44:01.140+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.c.JobApplicationController         : Retrieving application with ID: 5
+2025-08-05T15:44:01.141+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.service.JobApplicationService      : Retrieving application with ID: 5
+2025-08-05T15:44:04.590+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T15:44:04.595+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:44:04.596+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:44:04.601+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:44:11.025+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:44:11.025+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:44:11.025+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:45:17.053+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session destroyed: E02C2E2B02A464B2793D787A5A017E5A at 2025-08-05T15:45:17.053222400
+2025-08-05T15:45:18.039+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.config.SessionListener             : Session created: 0F54F67EAA105E13A255536F6823861C at 2025-08-05T15:45:18.039509700
+2025-08-05T15:45:18.039+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T15:46:57.212+05:30  INFO 15660 --- [JobApplication] [Catalina-utility-1] c.e.J.config.SessionListener             : Session destroyed: 0F54F67EAA105E13A255536F6823861C at 2025-08-05T15:46:57.212066600
+2025-08-05T15:49:58.238+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.config.SessionListener             : Session created: EEB6D8326FAFB6B7671677941EC9DB84 at 2025-08-05T15:49:58.238264700
+2025-08-05T15:49:58.238+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T15:50:06.759+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T15:50:06.760+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:50:06.761+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:50:06.768+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:50:09.741+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T15:50:09.749+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:50:09.749+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:50:09.756+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:50:12.339+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:50:12.340+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:50:12.349+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:50:43.054+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.c.JobApplicationController         : Session is valid for user: Nikhil
+2025-08-05T15:50:43.712+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Session is valid for user: Nikhil
+2025-08-05T15:50:48.141+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Session is valid for user: Nikhil
+2025-08-05T15:50:48.147+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Current user: Nikhil
+2025-08-05T15:50:48.237+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T15:50:48.264+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:50:48.265+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:50:48.270+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:50:50.739+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T15:50:50.747+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:50:50.748+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:50:50.753+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:50:51.867+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.c.JobApplicationController         : Retrieving application with ID: 4
+2025-08-05T15:50:51.867+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.service.JobApplicationService      : Retrieving application with ID: 4
+2025-08-05T15:50:56.333+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T15:50:56.344+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:50:56.345+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:50:56.351+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:50:59.027+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Retrieving application with ID: 4
+2025-08-05T15:50:59.028+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieving application with ID: 4
+2025-08-05T15:51:16.879+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.config.SessionListener             : Session destroyed: C2A542ADB7D3DABC8186F1BFF6D4AB7B at 2025-08-05T15:51:16.879467300
+2025-08-05T15:51:17.173+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session created: D3D7EB7BE16FF49158C65CE18D9EE023 at 2025-08-05T15:51:17.173267
+2025-08-05T15:51:17.174+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T15:51:25.569+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T15:51:25.573+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:51:25.574+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:51:25.580+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:51:28.541+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T15:51:28.546+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:51:28.547+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:51:28.553+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:51:30.420+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.c.JobApplicationController         : Retrieving application with ID: 4
+2025-08-05T15:51:30.421+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.service.JobApplicationService      : Retrieving application with ID: 4
+2025-08-05T15:52:03.706+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T15:52:03.707+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T15:52:03.712+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T15:52:23.532+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.config.SessionListener             : Session destroyed: 9774563CB7356789777D374DD3BEEAB9 at 2025-08-05T15:52:23.532900600
+2025-08-05T15:52:23.835+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.config.SessionListener             : Session created: 5A18CB97C3BA5F71E724D08E82CEBA2F at 2025-08-05T15:52:23.835251900
+2025-08-05T15:52:23.837+05:30  INFO 15660 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T15:57:47.943+05:30  INFO 14152 --- [JobApplication] [main] c.e.JobApplication.JobApplicationTests   : Starting JobApplicationTests using Java 21.0.6 with PID 14152 (started by Nikhil in D:\Nik\cursor pj\JobApplication)
+2025-08-05T15:57:47.945+05:30  INFO 14152 --- [JobApplication] [main] c.e.JobApplication.JobApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2025-08-05T15:57:48.387+05:30  INFO 14152 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-05T15:57:48.421+05:30  INFO 14152 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 28 ms. Found 1 JPA repository interface.
+2025-08-05T15:57:48.930+05:30  INFO 14152 --- [JobApplication] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-05T15:57:48.970+05:30  INFO 14152 --- [JobApplication] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-08-05T15:57:48.997+05:30  INFO 14152 --- [JobApplication] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-05T15:57:49.228+05:30  INFO 14152 --- [JobApplication] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-05T15:57:49.253+05:30  INFO 14152 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-05T15:57:49.387+05:30  INFO 14152 --- [JobApplication] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@31b6b0c7
+2025-08-05T15:57:49.389+05:30  INFO 14152 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-05T15:57:49.441+05:30  INFO 14152 --- [JobApplication] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-05T15:57:49.936+05:30  INFO 14152 --- [JobApplication] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-05T15:57:49.974+05:30  INFO 14152 --- [JobApplication] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-05T15:57:49.985+05:30  INFO 14152 --- [JobApplication] [main] c.e.J.config.SecurityConfig              : Creating in-memory users: Nikhil and admin
+2025-08-05T15:57:50.335+05:30  WARN 14152 --- [JobApplication] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-05T15:57:50.367+05:30  INFO 14152 --- [JobApplication] [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-08-05T15:57:50.526+05:30  INFO 14152 --- [JobApplication] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name customAuthenticationProvider
+2025-08-05T15:57:50.527+05:30  WARN 14152 --- [JobApplication] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-08-05T15:57:50.837+05:30  INFO 14152 --- [JobApplication] [main] c.e.JobApplication.JobApplicationTests   : Started JobApplicationTests in 3.136 seconds (process running for 3.79)
+2025-08-05T15:57:51.117+05:30  INFO 14152 --- [JobApplication] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-05T15:57:51.118+05:30  INFO 14152 --- [JobApplication] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-05T15:57:51.125+05:30  INFO 14152 --- [JobApplication] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-05T16:16:48.280+05:30  INFO 19616 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Starting JobApplication using Java 21.0.6 with PID 19616 (D:\Nik\cursor pj\JobApplication\target\classes started by Nikhil in D:\Nik\cursor pj\JobApplication)
+2025-08-05T16:16:48.283+05:30  INFO 19616 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-08-05T16:16:48.745+05:30  INFO 19616 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-05T16:16:48.794+05:30  INFO 19616 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 1 JPA repository interface.
+2025-08-05T16:16:49.263+05:30  INFO 19616 --- [JobApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-05T16:16:49.274+05:30  INFO 19616 --- [JobApplication] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-05T16:16:49.274+05:30  INFO 19616 --- [JobApplication] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-08-05T16:16:49.321+05:30  INFO 19616 --- [JobApplication] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-05T16:16:49.321+05:30  INFO 19616 --- [JobApplication] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1006 ms
+2025-08-05T16:16:49.478+05:30  INFO 19616 --- [JobApplication] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-05T16:16:49.536+05:30  INFO 19616 --- [JobApplication] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-08-05T16:16:49.569+05:30  INFO 19616 --- [JobApplication] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-05T16:16:49.803+05:30  INFO 19616 --- [JobApplication] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-05T16:16:49.833+05:30  INFO 19616 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-05T16:16:49.953+05:30  INFO 19616 --- [JobApplication] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a453f8d
+2025-08-05T16:16:49.955+05:30  INFO 19616 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-05T16:16:50.018+05:30  INFO 19616 --- [JobApplication] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-05T16:16:50.538+05:30  INFO 19616 --- [JobApplication] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-05T16:16:50.572+05:30  INFO 19616 --- [JobApplication] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-05T16:16:50.579+05:30  INFO 19616 --- [JobApplication] [main] c.e.J.config.SecurityConfig              : Creating in-memory users: Nikhil and admin
+2025-08-05T16:16:50.872+05:30  WARN 19616 --- [JobApplication] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-05T16:16:50.897+05:30  INFO 19616 --- [JobApplication] [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-08-05T16:16:51.047+05:30  INFO 19616 --- [JobApplication] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name customAuthenticationProvider
+2025-08-05T16:16:51.048+05:30  WARN 19616 --- [JobApplication] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-08-05T16:16:51.324+05:30  INFO 19616 --- [JobApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-05T16:16:51.329+05:30  INFO 19616 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Started JobApplication in 3.331 seconds (process running for 3.627)
+2025-08-05T16:16:51.334+05:30  INFO 19616 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Job Application Spring Boot app has started successfully.
+2025-08-05T16:17:04.103+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-05T16:17:04.103+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-05T16:17:04.104+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-05T16:17:05.213+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session created: 9018D2366EF644F5FF0E4E38AE589EEF at 2025-08-05T16:17:05.213012900
+2025-08-05T16:17:05.213+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:17:10.773+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:17:10.802+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:17:10.803+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:17:10.928+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:17:16.976+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:17:16.980+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:17:16.981+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:17:16.987+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:17:31.998+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.config.SessionListener             : Session destroyed: 7B8D3E23C244234712371DD5E051A5E9 at 2025-08-05T16:17:31.998014200
+2025-08-05T16:17:32.233+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.config.SessionListener             : Session created: C94C4CC92EFAA4C0EF348338758601EF at 2025-08-05T16:17:32.233006900
+2025-08-05T16:17:32.234+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:18:49.479+05:30  INFO 19616 --- [JobApplication] [Catalina-utility-1] c.e.J.config.SessionListener             : Session destroyed: C94C4CC92EFAA4C0EF348338758601EF at 2025-08-05T16:18:49.479032600
+2025-08-05T16:19:22.222+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.config.SessionListener             : Session created: 69F6A4EE981B4294E88CBF2311854C50 at 2025-08-05T16:19:22.222030
+2025-08-05T16:19:22.222+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:19:22.433+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:19:22.434+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:19:22.434+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:19:22.439+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:19:26.517+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:19:26.521+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:19:26.521+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:19:26.527+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:19:27.027+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:19:27.032+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:19:27.032+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:19:27.036+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:19:27.202+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:19:27.206+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:19:27.206+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:19:27.214+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:19:27.331+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:19:27.335+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:19:27.335+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:19:27.342+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:19:30.666+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:19:30.672+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:19:30.673+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:19:30.681+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:19:33.953+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:19:33.953+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:19:33.959+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:20:24.658+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:20:24.663+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:20:24.663+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:20:24.669+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:20:25.572+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.c.JobApplicationController         : Retrieving application with ID: 4
+2025-08-05T16:20:25.572+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieving application with ID: 4
+2025-08-05T16:21:28.055+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.config.SessionListener             : Session destroyed: A2455682EB6A3D1BC38D8A44A50BFE60 at 2025-08-05T16:21:28.055226700
+2025-08-05T16:21:29.046+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session created: DC89BEE694C7E32BCD81F1D1DDE0B616 at 2025-08-05T16:21:29.046351500
+2025-08-05T16:21:29.047+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:22:24.268+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.c.JobApplicationController         : Checking admin status for user Nikhil: false with authorities: [ROLE_USER]
+2025-08-05T16:22:24.272+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:22:24.272+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:22:24.277+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:23:39.052+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session destroyed: DE2C282947AF889DE8EBCDCD9C304D04 at 2025-08-05T16:23:39.052212900
+2025-08-05T16:23:39.087+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.config.SessionListener             : Session created: 7A0B850607DC10263ABC5D59550ABEBC at 2025-08-05T16:23:39.087977100
+2025-08-05T16:23:39.088+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:24:49.729+05:30  INFO 19616 --- [JobApplication] [Catalina-utility-1] c.e.J.config.SessionListener             : Session destroyed: 7A0B850607DC10263ABC5D59550ABEBC at 2025-08-05T16:24:49.729118
+2025-08-05T16:30:47.900+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session created: 2360425681E82EFCBB4D05667ADCE225 at 2025-08-05T16:30:47.900014300
+2025-08-05T16:30:47.900+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:32:16.628+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T16:32:16.628+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:32:16.628+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:32:16.641+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:33:26.036+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.config.SessionListener             : Session destroyed: 78FE5E25FFA11C00B26C4ECCCC5473F9 at 2025-08-05T16:33:26.036786800
+2025-08-05T16:33:27.044+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.config.SessionListener             : Session created: 2459761D849778B0CE6DC2509E94CB76 at 2025-08-05T16:33:27.044763500
+2025-08-05T16:33:27.044+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:34:50.114+05:30  INFO 19616 --- [JobApplication] [Catalina-utility-2] c.e.J.config.SessionListener             : Session destroyed: 2459761D849778B0CE6DC2509E94CB76 at 2025-08-05T16:34:50.114527600
+2025-08-05T16:35:12.684+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.config.SessionListener             : Session created: BC67C31F3083AABF97FF937CB0BF071B at 2025-08-05T16:35:12.684273900
+2025-08-05T16:35:12.684+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:35:12.856+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T16:35:12.858+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T16:35:12.859+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T16:35:12.869+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T16:36:45.038+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.config.SessionListener             : Session destroyed: EEFD5AEA4129380755ED9BF5A22F4EE6 at 2025-08-05T16:36:45.038002
+2025-08-05T16:36:45.070+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session created: 405B64EEA6488449ADF786C6ABA1EB66 at 2025-08-05T16:36:45.070080300
+2025-08-05T16:36:45.071+05:30  INFO 19616 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T16:37:50.237+05:30  INFO 19616 --- [JobApplication] [Catalina-utility-1] c.e.J.config.SessionListener             : Session destroyed: 405B64EEA6488449ADF786C6ABA1EB66 at 2025-08-05T16:37:50.237704500
+2025-08-05T18:04:04.950+05:30  INFO 1776 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Starting JobApplication using Java 21.0.7 with PID 1776 (D:\Nik\cursor pj\JobApplication\target\classes started by Nikhil in D:\Nik\cursor pj\JobApplication)
+2025-08-05T18:04:04.950+05:30  INFO 1776 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-08-05T18:04:05.528+05:30  INFO 1776 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-05T18:04:05.564+05:30  INFO 1776 --- [JobApplication] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 40 ms. Found 1 JPA repository interface.
+2025-08-05T18:04:06.068+05:30  INFO 1776 --- [JobApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-05T18:04:06.085+05:30  INFO 1776 --- [JobApplication] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-05T18:04:06.085+05:30  INFO 1776 --- [JobApplication] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-08-05T18:04:06.134+05:30  INFO 1776 --- [JobApplication] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-05T18:04:06.134+05:30  INFO 1776 --- [JobApplication] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1148 ms
+2025-08-05T18:04:06.297+05:30  INFO 1776 --- [JobApplication] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-05T18:04:06.351+05:30  INFO 1776 --- [JobApplication] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-08-05T18:04:06.382+05:30  INFO 1776 --- [JobApplication] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-05T18:04:06.600+05:30  INFO 1776 --- [JobApplication] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-05T18:04:06.614+05:30  INFO 1776 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-05T18:04:06.775+05:30  INFO 1776 --- [JobApplication] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@69c33ea2
+2025-08-05T18:04:06.775+05:30  INFO 1776 --- [JobApplication] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-05T18:04:06.851+05:30  INFO 1776 --- [JobApplication] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-05T18:04:07.349+05:30  INFO 1776 --- [JobApplication] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-05T18:04:07.395+05:30  INFO 1776 --- [JobApplication] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-05T18:04:07.396+05:30  INFO 1776 --- [JobApplication] [main] c.e.J.config.SecurityConfig              : Creating in-memory users: Nikhil and admin
+2025-08-05T18:04:07.712+05:30  WARN 1776 --- [JobApplication] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-05T18:04:07.729+05:30  INFO 1776 --- [JobApplication] [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-08-05T18:04:07.879+05:30  INFO 1776 --- [JobApplication] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name customAuthenticationProvider
+2025-08-05T18:04:07.879+05:30  WARN 1776 --- [JobApplication] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-08-05T18:04:08.145+05:30  INFO 1776 --- [JobApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-05T18:04:08.162+05:30  INFO 1776 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Started JobApplication in 3.548 seconds (process running for 3.939)
+2025-08-05T18:04:08.162+05:30  INFO 1776 --- [JobApplication] [main] c.example.JobApplication.JobApplication  : Job Application Spring Boot app has started successfully.
+2025-08-05T18:04:13.396+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-05T18:04:13.396+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-05T18:04:13.396+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-08-05T18:04:13.845+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session created: AD1D0CF6A3753EDA1DBDA6AD78CAB291 at 2025-08-05T18:04:13.845573200
+2025-08-05T18:04:13.846+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T18:04:18.474+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T18:04:18.502+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T18:04:18.503+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T18:04:18.617+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T18:04:20.666+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T18:04:20.670+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T18:04:20.670+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T18:04:20.679+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T18:04:22.348+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.c.JobApplicationController         : Retrieving application with ID: 5
+2025-08-05T18:04:22.349+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieving application with ID: 5
+2025-08-05T18:04:28.503+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieving application with ID: 5
+2025-08-05T18:04:28.506+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Validating application for: MAX VERSTAPPEN
+2025-08-05T18:04:28.506+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Saving job application to database...
+2025-08-05T18:04:28.506+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Set last edited date to: 2025-08-05
+2025-08-05T18:04:28.529+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Application data: JobApplication{fullname='MAX VERSTAPPEN', dob=1997-09-30, phone='56416264897956', email='maxverstappen@gmail.com', portfolio='', location='Belgium', education='AIML', experience='Fresher', years='', skills=[], otherSkills='', projects='', reference='', reason='Simply Lovely', declaration=true}
+2025-08-05T18:04:28.529+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Application saved successfully.
+2025-08-05T18:04:28.543+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-6] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T18:04:28.545+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T18:04:28.545+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T18:04:28.545+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-7] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T18:04:29.412+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.c.JobApplicationController         : Retrieving application with ID: 5
+2025-08-05T18:04:29.412+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.service.JobApplicationService      : Retrieving application with ID: 5
+2025-08-05T18:04:41.559+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-9] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T18:04:41.559+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T18:04:41.559+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T18:04:41.577+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-10] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T18:04:43.454+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T18:04:43.464+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T18:04:43.465+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T18:04:43.467+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-2] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T18:04:45.926+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-3] c.e.J.c.JobApplicationController         : Checking admin status for user admin: true with authorities: [ROLE_ADMIN, ROLE_USER]
+2025-08-05T18:04:45.926+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T18:04:45.926+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T18:04:45.938+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-4] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T18:04:48.933+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.c.JobApplicationController         : Retrieving all applications for dashboard
+2025-08-05T18:04:48.934+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieving all job applications from database...
+2025-08-05T18:04:48.940+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-5] c.e.J.service.JobApplicationService      : Retrieved 5 applications
+2025-08-05T18:05:50.052+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-8] c.e.J.config.SessionListener             : Session destroyed: EE3C3399202F81AA10904B3B817AEB21 at 2025-08-05T18:05:50.052414
+2025-08-05T18:05:51.046+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session created: 58106FA330C86DC3026F95B6CEB7BD89 at 2025-08-05T18:05:51.046701300
+2025-08-05T18:05:51.046+05:30  INFO 1776 --- [JobApplication] [http-nio-8080-exec-1] c.e.J.config.SessionListener             : Session timeout set to: 60 seconds
+2025-08-05T18:07:06.294+05:30  INFO 1776 --- [JobApplication] [Catalina-utility-1] c.e.J.config.SessionListener             : Session destroyed: 58106FA330C86DC3026F95B6CEB7BD89 at 2025-08-05T18:07:06.294268200
+2025-08-05T18:11:18.147+05:30  INFO 1776 --- [JobApplication] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-05T18:11:18.151+05:30  INFO 1776 --- [JobApplication] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-05T18:11:18.151+05:30  INFO 1776 --- [JobApplication] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-05T18:11:18.151+05:30  INFO 1776 --- [JobApplication] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-05T18:11:18.171+05:30  INFO 1776 --- [JobApplication] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
